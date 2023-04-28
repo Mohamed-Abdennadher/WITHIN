@@ -13,6 +13,13 @@ enum MenuState {
     SETTINGS_MENU
 };
 
+typedef struct {
+    SDL_Surface *sprite;
+    SDL_Rect posScreen;
+    SDL_Rect posSprite;
+    int direction; // 0 for right, 1 for left
+} Personne;
+
 
 typedef struct{
 	char *url;
@@ -34,9 +41,17 @@ typedef struct{
 	//menu
 	int menu(SDL_Surface *screen);
 		//play page
+		int play_page(SDL_Surface *screen) ; 
+
+
+//main pages
+	//menu
+	int menu(SDL_Surface *screen);
+		//play page
 		// setting page 
 	int settings_page(SDL_Surface *screen);
-
+	
+	int play_page(SDL_Surface *screen);
 
 
 //image

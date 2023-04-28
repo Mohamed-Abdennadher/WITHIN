@@ -63,8 +63,8 @@ void init_BG (image *imge ,  char url[] ){
 
 	imge->pos_screen.x=0;
 	imge->pos_screen.y=0;
-	imge->pos_mask.x=0;
-	imge->pos_mask.y=0;
+	imge->pos_mask.x=1500;
+	imge->pos_mask.y=1500;
 	imge->pos_mask.h=SCREEN_H;
 	imge->pos_mask.w=SCREEN_W;
 
@@ -92,6 +92,7 @@ void render_BTN(SDL_Surface *screen, image *imge , int w , int h , int x ,int y)
 	imge->pos_mask.h=h;
 	imge->pos_screen.x= x; 
 	imge->pos_screen.y= y;
+	
 	//Coller et Afficher l'image du back dans screen
 	SDL_BlitSurface (imge->img,NULL, screen, &(imge->pos_screen));
 }

@@ -71,6 +71,9 @@ int menu(SDL_Surface *screen) {
 						if (BTN_clicked(event , settings)){
 							quit=  settings_page(screen); 
 						}
+						if (BTN_clicked(event , play)){
+							quit=  play_page(screen); 
+						}
 						if (BTN_clicked(event , exit)){
 							running = 0; 
 						}
