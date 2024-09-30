@@ -1,0 +1,26 @@
+how old is ahmed ?
+19
+20
+42
+15
+2
+what's my favorite color ?
+red
+green
+blue 
+pink
+1
+where ma i from ?
+tunis
+beja
+tozer
+safx
+3
+how many toys do I have ?
+3
+2
+none
+4
+2
+
+
